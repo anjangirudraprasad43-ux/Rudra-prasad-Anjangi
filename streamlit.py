@@ -17,7 +17,7 @@ st.caption("Slightly lighter colored words")
 
 
 
-st.video(r"C:\Users\rudra\Downloads\vedanshi.mp4")
+
 
 
 st.checkbox("Checkbox")
