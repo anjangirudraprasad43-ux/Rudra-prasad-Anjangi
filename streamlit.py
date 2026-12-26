@@ -91,9 +91,7 @@ st.exception(RuntimeError("RuntimeError exception"))
 
 st.sidebar.title("Made by Rudra")
 
-st.sidebar.image(
-    r"C:\Users\rudra\OneDrive\Pictures\Gemini_Generated_Image_ebk89febk89febk8.png"
-)
+
 
 
 df = pd.DataFrame(
