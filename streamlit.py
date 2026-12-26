@@ -15,7 +15,7 @@ st.markdown("**Markdown words**")
 st.caption("Slightly lighter colored words")
 
 
-st.image(r"C:\Users\rudra\OneDrive\Pictures\Gemini_Generated_Image_ebk89febk89febk8.png")
+
 
 st.video(r"C:\Users\rudra\Downloads\vedanshi.mp4")
 
